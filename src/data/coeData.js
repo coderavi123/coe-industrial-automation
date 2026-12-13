@@ -107,13 +107,7 @@ export const coeData = {
     },
   ],
 
-  members: [
-    {
-      name: "Abhik Biswas",
-      role: "Web & Technical Coordinator",
-      details: "B.Tech, Dept. of Electrical Engineering (3rd Year), Institute of Engineering & Management, Kolkata",
-    },
-  ],
+  
 
   contact: {
     address:
