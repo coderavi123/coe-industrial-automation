@@ -100,7 +100,7 @@ export const coeData = {
     {
       name: "Prof. Dr. Debasis Chatterjee",
       role: "Faculty Coordinator — Centre of Excellence on Industrial Automation",
-      designation: "Professor, Department of Electrical Engineering",
+      designation: "Associate Professor, Department of Electrical Engineering",
       email: "Debasis.Chatterjee@iem.edu.in",
       phone: "9647645540",
       photo: "./images/debasis-chatterjee.jpg",
